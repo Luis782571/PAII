@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luis Angel Huaman Medina — Portafolio & CV</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+
+  <style>
+    :root {
+      --bg-papel: #f6f5f2;
+      --bg-tarjeta: #ffffff;
+      --tinta: #111827;
+      --tinta-suave: #4b5563;
+      --acento: #059669;
+      --acento-hover: #047857;
+      --acento-claro: #d1fae5;
+      --borde: #e5e7eb;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-papel);
+      color: var(--tinta);
+      font-family: 'Inter', sans-serif;
+    }
+
+    h1, h2, h3, .navbar-brand {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .nav-flotante {
+      background-color: rgba(246, 245, 242, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--borde);
+    }
+
+    .nav-link {
+      color: var(--tinta) !important;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    .nav-link:hover {
+      color: var(--acento) !important;
+    }
+
+    .hero-editorial {
+      padding: 80px 0 60px;
+      border-bottom: 1px solid var(--borde);
+    }
+
+    .etiqueta-estado {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--acento-claro);
+      color: #065f46;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+
+    .punto-verde {
+      width: 8px;
+      height: 8px;
+      background-color: var(--acento);
+      border-radius: 50%;
+    }
+
+    .titulo-gigante {
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+    }
+
+    .btn-acento {
+      background-color: var(--tinta);
+      color: #ffffff;
+      font-weight: 600;
+      padding: 12px 26px;
+      border-radius: 10px;
+      border: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-acento:hover {
+      background-color: var(--acento);
+      color: #ffffff;
+    }
+
+    .btn-borde {
+      background-color: transparent;
+      color: var(--tinta);
+      font-weight: 600;
+      padding: 12px 26px;
+      border-radius: 10px;
+      border: 1.5px solid var(--tinta);
+    }
+
+    .btn-borde:hover {
+      background-color: var(--tinta);
+      color: #ffffff;
+    }
+
+    .caja-bento {
+      background-color: var(--bg-tarjeta);
+      border: 1px solid var(--borde);
+      border-radius: 20px;
+      padding: 32px;
+      height: 100%;
+    }
+
+    .caja-oscura {
+      background-color: var(--tinta);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 32px;
+      height: 100%;
+    }
+
+    .numero-seccion {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--acento);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .linea-tiempo {
+      border-left: 2px solid var(--borde);
+      padding-left: 20px;
+      margin-left: 6px;
+    }
+
+    .item-tiempo {
+      position: relative;
+      padding-bottom: 24px;
+    }
+
+    .item-tiempo:last-child {
+      padding-bottom: 0;
+    }
+
+    .item-tiempo::before {
+      content: "";
+      position: absolute;
+      left: -27px;
+      top: 5px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: var(--acento);
+      border: 2px solid #ffffff;
+    }
+
+    .tag-skill {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      background-color: var(--bg-papel);
+      color: var(--tinta);
+      border: 1px solid var(--borde);
+      margin: 4px;
+    }
+
+    .tag-skill-destacado {
+      background-color: var(--tinta);
+      color: #ffffff;
+      border-color: var(--tinta);
+    }
+
+    .input-limpio {
+      background-color: var(--bg-papel);
+      border: 1px solid var(--borde);
+      border-radius: 12px;
+      padding: 12px 16px;
+      color: var(--tinta);
+    }
+
+    .input-limpio:focus {
+      background-color: #ffffff;
+      border-color: var(--acento);
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.15);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg nav-flotante sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-5" href="#">LAHM<span style="color: var(--acento);">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNav">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#perfil">Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experiencia">Trayectoria</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="perfil" class="hero-editorial">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-8">
+          <div class="etiqueta-estado mb-4">
+            <span class="punto-verde"></span>
+            Disponible para prácticas y proyectos
+          </div>
+          <h1 class="titulo-gigante mb-4">
+            Luis Angel<br>Huaman Medina
+          </h1>
+          <p class="fs-5 mb-4" style="color: var(--tinta-suave); max-width: 580px;">
+            Estudiante de <strong>Ingeniería de Sistemas en la UNC</strong>. Enfocado en desarrollo web, resolución de problemas y aprendizaje constante.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#contacto" class="btn btn-acento">Escribirme un mensaje</a>
+            <a href="#experiencia" class="btn btn-borde">Explorar CV</a>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="caja-oscura d-flex flex-column justify-content-between">
+            <div>
+              <span class="text-uppercase small fw-bold" style="color: #6ee7b7; letter-spacing: 0.08em;">Ficha rápida</span>
+              <h3 class="h4 fw-bold mt-2 mb-4">Datos de contacto</h3>
+            </div>
+            <div class="d-flex flex-column gap-3">
+              <div>
+                <div class="small text-secondary">Ubicación</div>
+                <div class="fw-semibold">Cajamarca, Perú</div>
+              </div>
+              <div>
+                <div class="small text-secondary">Modalidad</div>
+                <div class="fw-semibold">Prácticas / Tiempo parcial</div>
+              </div>
+              <div>
+                <div class="small text-secondary">Correo institucional</div>
+                <a href="mailto:lhuamanm_24_2@unc.edu.pe" class="fw-semibold text-decoration-none" style="color: #6ee7b7;">
+                  lhuamanm_24_2@unc.edu.pe
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="experiencia" class="py-5">
+    <div class="container py-3">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="caja-bento">
+            <span class="numero-seccion">01 / Perfil</span>
+            <h2 class="h3 fw-bold mb-3">Sobre mí</h2>
+            <p style="color: var(--tinta-suave); line-height: 1.75;">
+              Soy un estudiante dispuesto a aprender todo lo necesario para crecer en el mundo de la tecnología. Disfruto programar, escuchar música y asumir nuevos retos de forma continua.
+            </p>
+            <hr class="my-4">
+            <span class="numero-seccion">02 / Formación</span>
+            <h3 class="h5 fw-bold mb-3">Educación</h3>
+            <div class="linea-tiempo">
+              <div class="item-tiempo">
+                <div class="fw-bold">Universidad Nacional de Cajamarca</div>
+                <div class="small fw-semibold" style="color: var(--acento);">Ingeniería de Sistemas</div>
+              </div>
+              <div class="item-tiempo">
+                <div class="fw-bold">Delta</div>
+                <div class="small" style="color: var(--tinta-suave);">Secundaria completa</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="caja-bento">
+            <span class="numero-seccion">03 / Recorrido</span>
+            <h2 class="h3 fw-bold mb-4">Experiencia y Proyectos</h2>
+            <div class="linea-tiempo">
+              <div class="item-tiempo">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                  <h3 class="h5 fw-bold mb-0">Profesor de Academia</h3>
+                  <span class="badge rounded-pill px-3 py-2" style="background-color: var(--acento-claro); color: #065f46;">
+                    2024 — 2026
+                  </span>
+                </div>
+                <p class="mb-0" style="color: var(--tinta-suave); line-height: 1.7;">
+                  Desarrollé habilidades blandas clave, liderazgo en aula y seguridad para comunicar ideas con claridad frente al público.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="habilidades" class="py-4">
+    <div class="container">
+      <div class="caja-bento">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-4">
+            <span class="numero-seccion">04 / Stack</span>
+            <h2 class="h3 fw-bold mb-2">Habilidades</h2>
+            <p class="small mb-0" style="color: var(--tinta-suave);">
+              Herramientas técnicas y competencias personales que aplico en cada proyecto.
+            </p>
+          </div>
+          <div class="col-lg-8">
+            <span class="tag-skill tag-skill-destacado">HTML5</span>
+            <span class="tag-skill tag-skill-destacado">CSS3</span>
+            <span class="tag-skill tag-skill-destacado">Bootstrap 5</span>
+            <span class="tag-skill">Trabajo en equipo</span>
+            <span class="tag-skill">Resolución de problemas</span>
+            <span class="tag-skill">Oratoria y enseñanza</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="py-5">
+    <div class="container py-3">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="caja-bento">
+            <span class="numero-seccion">05 / Contacto</span>
+            <h2 class="h3 fw-bold mb-2">Envíame un mensaje</h2>
+            <p class="small mb-4" style="color: var(--tinta-suave);">
+              Completa tus datos para enviarme una propuesta o consulta.
+            </p>
+
+            <form action="/servidor.php" method="post">
+              <input type="hidden" name="codigo" value="CV-001">
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nombre" class="form-label fw-semibold small">Nombre</label>
+                  <input type="text" class="form-control input-limpio" id="nombre" name="nombre" value="Angel" placeholder="Tu nombre completo">
+                </div>
+
+                <div class="col-md-6">
+                  <label for="tipo_documento" class="form-label fw-semibold small">Tipo de documento</label>
+                  <select class="form-select input-limpio" id="tipo_documento" name="tipo_documento">
+                    <option value="DNI">DNI</option>
+                    <option value="Pasaporte">Pasaporte</option>
+                    <option value="RUC" selected>RUC</option>
+                  </select>
+                </div>
+
+                <div class="col-md-12">
+                  <label for="password" class="form-label fw-semibold small">Contraseña</label>
+                  <input type="password" class="form-control input-limpio" id="password" name="password" value="123">
+                </div>
+
+                <div class="col-md-12">
+                  <label for="descripcion" class="form-label fw-semibold small">Descripción / Mensaje</label>
+                  <textarea class="form-control input-limpio" id="descripcion" name="descripcion" rows="4" placeholder="Escribe aquí tu mensaje..."></textarea>
+                </div>
+              </div>
+
+              <div class="mt-4 d-flex gap-2">
+                <button type="submit" class="btn btn-acento">Enviar</button>
+                <button type="reset" class="btn btn-borde">Reset</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 border-top" style="border-color: var(--borde) !important;">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center small" style="color: var(--tinta-suave);">
+      <span>Luis Angel Huaman Medina</span>
+      <span>Cajamarca, Perú · 2026</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
